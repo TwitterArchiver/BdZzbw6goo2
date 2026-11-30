@@ -1,0 +1,221 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1560533329912311808",
+    "conversation_id": "2120098685585338672",
+    "created_at": "2026-11-10T10:42:08.000Z",
+    "display_text_range": [
+      15,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T11:42:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120104716655079921"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2090098364562214912",
+          "start": 0,
+          "username": "Chinese404new"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120104716655079921",
+    "in_reply_to_user_id": "1560533329912311808",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120104445573046281",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Chinese404new 而且规格也挺像的，100微克*24贴/盒"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1560533329912311808",
+        "conversation_id": "2120098685585338672",
+        "created_at": "2026-11-10T10:42:08.000Z",
+        "display_text_range": [
+          15,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T11:42:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120104716655079921"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2090098364562214912",
+              "start": 0,
+              "username": "Chinese404new"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120104716655079921",
+        "in_reply_to_user_id": "1560533329912311808",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120104445573046281",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Chinese404new 而且规格也挺像的，100微克*24贴/盒"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1560533329912311808",
+        "conversation_id": "2120098685585338672",
+        "created_at": "2026-11-10T10:41:04.000Z",
+        "display_text_range": [
+          15,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T11:41:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120104445573046281"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2090098364562214912",
+              "start": 0,
+              "username": "Chinese404new"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120104445573046281",
+        "in_reply_to_user_id": "2090098364562214912",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120103596188459014",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Chinese404new 我看之前同样的图片和名字的一个链接（不确定是不是同一个）的评论中晒的图片就是这个"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-19T07:45:35.000Z",
+        "description": "MTF /HRT since 25.11.16/抑郁(疑似已转双)/ASD/互fo/oder/已经出柜了，家长党",
+        "id": "1560533329912311808",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120104716655079921",
+        "name": "Lily 🏳️‍⚧️",
+        "pinned_tweet_id": "2036571069851771293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560533329912311808/1771295987",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023587572161933312/nuq0npKD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1371,
+          "following_count": 1545,
+          "like_count": 169229,
+          "listed_count": 0,
+          "media_count": 81,
+          "tweet_count": 716
+        },
+        "url": "",
+        "username": "BdZzbw6goo2",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-19T15:29:06.000Z",
+        "description": "往后庙堂之事不再言语，只为当下之极乐也—公元2026-10-02/黄帝4723年八月廿一日/MTF/HRT于2026-10-09/自制含糖/朝堂之事勿扰/\n帝德、纳德、日帝（海）作战/常礼造型爱好者",
+        "id": "2090098364562214912",
+        "is_identity_verified": false,
+        "location": "你认为在哪就在哪",
+        "most_recent_tweet_id": "2120103596188459014",
+        "name": "愿海莲",
+        "pinned_tweet_id": "2114216177840869516",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2090098364562214912/1790949885",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109936180837994496/rD9OXCH2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 277,
+          "following_count": 480,
+          "like_count": 11484,
+          "listed_count": 0,
+          "media_count": 129,
+          "tweet_count": 2092
+        },
+        "url": "",
+        "username": "Chinese404new",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

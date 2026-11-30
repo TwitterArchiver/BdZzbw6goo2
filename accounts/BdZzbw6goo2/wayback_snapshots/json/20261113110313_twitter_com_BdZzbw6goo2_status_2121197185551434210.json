@@ -1,0 +1,283 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1560533329912311808",
+    "conversation_id": "2120883441088741464",
+    "created_at": "2026-11-13T11:03:13.000Z",
+    "display_text_range": [
+      30,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T12:03:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121197185551434210"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2001675650994999296",
+          "start": 0,
+          "username": "Pluralitysubsys"
+        },
+        {
+          "end": 29,
+          "id": "2108201065019789312",
+          "start": 17,
+          "username": "hujisheng05"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121197185551434210",
+    "in_reply_to_user_id": "2001675650994999296",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120892848891646357",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Pluralitysubsys @hujisheng05 京东上就有，注射制剂的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1560533329912311808",
+        "conversation_id": "2120883441088741464",
+        "created_at": "2026-11-13T11:03:13.000Z",
+        "display_text_range": [
+          30,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T12:03:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121197185551434210"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2001675650994999296",
+              "start": 0,
+              "username": "Pluralitysubsys"
+            },
+            {
+              "end": 29,
+              "id": "2108201065019789312",
+              "start": 17,
+              "username": "hujisheng05"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121197185551434210",
+        "in_reply_to_user_id": "2001675650994999296",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120892848891646357",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Pluralitysubsys @hujisheng05 京东上就有，注射制剂的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2001675650994999296",
+        "conversation_id": "2120883441088741464",
+        "created_at": "2026-11-12T14:53:54.000Z",
+        "display_text_range": [
+          13,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T15:53:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120892848891646357"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2108201065019789312",
+              "start": 0,
+              "username": "hujisheng05"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120892848891646357",
+        "in_reply_to_user_id": "2108201065019789312",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 66,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120883441088741464",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hujisheng05 我是不知道纳洛酮哪里买"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-19T07:45:35.000Z",
+        "description": "MTF /HRT since 25.11.16/抑郁(疑似已转双)/ASD/互fo/oder/已经出柜了，家长党",
+        "id": "1560533329912311808",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121197185551434210",
+        "name": "Lily 🏳️‍⚧️",
+        "pinned_tweet_id": "2036571069851771293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560533329912311808/1771295987",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023587572161933312/nuq0npKD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1669,
+          "following_count": 1637,
+          "like_count": 172391,
+          "listed_count": 0,
+          "media_count": 86,
+          "tweet_count": 735
+        },
+        "url": "",
+        "username": "BdZzbw6goo2",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-18T15:27:35.000Z",
+        "description": "喜爱生物化学 | 渴望成为全知者 | HK | They | audhd | 道德感极强 | nssi | od | 绝不自杀 | 法外狂徒 | 精神状态疯癫 | hrt 3/3/26 |",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "sites.google.com/view/plurality…",
+                "end": 23,
+                "expanded_url": "https://sites.google.com/view/pluralitysubsystem2025personal",
+                "start": 0,
+                "url": "https://t.co/Bv5TPNjkK9"
+              }
+            ]
+          }
+        },
+        "id": "2001675650994999296",
+        "is_identity_verified": false,
+        "location": "全球最大的化工厂 A区第8期11栋0318室",
+        "most_recent_tweet_id": "2121192857289843020",
+        "name": "清梦与清云",
+        "pinned_tweet_id": "2120860561999339963",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2001675650994999296/1793799549",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117977162422923264/NAHmsqZa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 351,
+          "following_count": 258,
+          "like_count": 3832,
+          "listed_count": 2,
+          "media_count": 529,
+          "tweet_count": 5716
+        },
+        "url": "https://t.co/Bv5TPNjkK9",
+        "username": "Pluralitysubsys",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-08T14:22:25.000Z",
+        "description": "我是菜菜，主号@nanahime1cpc 又被封了，夺舍了槲寄生老师🥹💖寻回互关中！｜od自伤｜傻福精神病休学中｜一般路过同人女oc人｜阿普仙人｜感谢相遇感谢认识｜直fo是喜欢你。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 7,
+                "username": "nanahime1cpc"
+              }
+            ]
+          }
+        },
+        "id": "2108201065019789312",
+        "is_identity_verified": false,
+        "location": "槲寄生",
+        "most_recent_tweet_id": "2121167936090210451",
+        "name": "菜菜警官6.0（夺舍版）",
+        "pinned_tweet_id": "2115415002366824954",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2108201065019789312/1794480757",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114035727067713536/TnvsSpv__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 545,
+          "following_count": 380,
+          "like_count": 1964,
+          "listed_count": 1,
+          "media_count": 37,
+          "tweet_count": 516
+        },
+        "url": "",
+        "username": "hujisheng05",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

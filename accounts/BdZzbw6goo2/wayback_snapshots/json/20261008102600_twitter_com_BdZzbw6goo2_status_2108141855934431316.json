@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1560533329912311808",
+    "conversation_id": "2108062862568718564",
+    "created_at": "2026-10-08T10:26:00.000Z",
+    "display_text_range": [
+      14,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T11:26:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108141855934431316"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1514854557897363459",
+          "start": 0,
+          "username": "gugujigujigu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108141855934431316",
+    "in_reply_to_user_id": "1514854557897363459",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108095590060232889",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@gugujigujigu 我也是涂在大腿内侧上的啊，怪了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1560533329912311808",
+        "conversation_id": "2108062862568718564",
+        "created_at": "2026-10-08T10:26:00.000Z",
+        "display_text_range": [
+          14,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T11:26:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108141855934431316"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1514854557897363459",
+              "start": 0,
+              "username": "gugujigujigu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108141855934431316",
+        "in_reply_to_user_id": "1514854557897363459",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108095590060232889",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@gugujigujigu 我也是涂在大腿内侧上的啊，怪了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1514854557897363459",
+        "conversation_id": "2108062862568718564",
+        "created_at": "2026-10-08T07:22:09.000Z",
+        "display_text_range": [
+          13,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T08:22:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108095590060232889"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1560533329912311808",
+              "start": 0,
+              "username": "BdZzbw6goo2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108095590060232889",
+        "in_reply_to_user_id": "1560533329912311808",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108062862568718564",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@BdZzbw6goo2 可能是凝胶部位的问题，我亮丙+两次凝胶大腿内侧谷值能干到快300pg, 感觉可能是因为有时候会沾到🥚..."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-19T07:45:35.000Z",
+        "description": "MTF /HRT since 25.11.16/中重度抑郁/ASD/互fo/oder/已经出柜了，家长党",
+        "id": "1560533329912311808",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108141855934431316",
+        "name": "Lily 🏳️‍⚧️",
+        "pinned_tweet_id": "2036571069851771293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560533329912311808/1771295987",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023587572161933312/nuq0npKD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1230,
+          "following_count": 1431,
+          "like_count": 142683,
+          "listed_count": 0,
+          "media_count": 72,
+          "tweet_count": 690
+        },
+        "url": "",
+        "username": "BdZzbw6goo2",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-15T06:34:32.000Z",
+        "description": "brain splitting / whatever",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/guguji1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/guguji1",
+                "start": 0,
+                "url": "https://t.co/TnJvNMQEmC"
+              }
+            ]
+          }
+        },
+        "id": "1514854557897363459",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108095590060232889",
+        "name": "BuBu",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1514854557897363459/1788405490",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1890409285919936512/UcH_t5EP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 36,
+          "following_count": 548,
+          "like_count": 7159,
+          "listed_count": 0,
+          "media_count": 31,
+          "tweet_count": 332
+        },
+        "url": "https://t.co/TnJvNMQEmC",
+        "username": "gugujigujigu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

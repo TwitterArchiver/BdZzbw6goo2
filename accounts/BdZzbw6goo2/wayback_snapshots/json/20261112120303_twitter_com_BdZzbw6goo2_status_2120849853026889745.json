@@ -1,0 +1,272 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1560533329912311808",
+    "conversation_id": "2120849853026889745",
+    "created_at": "2026-11-12T12:03:03.000Z",
+    "display_text_range": [
+      0,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T13:03:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120849853026889745"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/mzk_amia2b/sta…",
+          "end": 40,
+          "expanded_url": "https://twitter.com/mzk_amia2b/status/2120827585521426465",
+          "start": 17,
+          "url": "https://t.co/BDTxyD3Js2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120849853026889745",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120827585521426465",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "好自然的伪声啊，而且听着超可爱的 https://t.co/BDTxyD3Js2"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 58900,
+        "height": 1080,
+        "media_key": "13_2120827410023411712",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2120827410023411712/img/zHZA2t5SmZ02uNgq.jpg",
+        "public_metrics": {
+          "view_count": 303
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120827410023411712/vid/avc1/480x270/VYkxTgNQbAxtB_34.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120827410023411712/vid/avc1/640x360/SiJT5pzJ3kRNsOIo.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120827410023411712/vid/avc1/1280x720/-Nx37Fa3sCx-wt2X.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2120827410023411712/pl/S3LknQA3WLfgN5BK.m3u8?tag=14"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1560533329912311808",
+        "conversation_id": "2120849853026889745",
+        "created_at": "2026-11-12T12:03:03.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T13:03:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120849853026889745"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/mzk_amia2b/sta…",
+              "end": 40,
+              "expanded_url": "https://twitter.com/mzk_amia2b/status/2120827585521426465",
+              "start": 17,
+              "url": "https://t.co/BDTxyD3Js2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120849853026889745",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120827585521426465",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "好自然的伪声啊，而且听着超可爱的 https://t.co/BDTxyD3Js2"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2120827410023411712"
+          ]
+        },
+        "author_id": "2047130718447529985",
+        "conversation_id": "2120827585521426465",
+        "created_at": "2026-11-12T10:34:34.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T11:34:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120827585521426465"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/nrhHXLcs9T",
+              "end": 53,
+              "expanded_url": "https://x.com/MZK_Amia2B/status/2120827585521426465/video/1",
+              "media_key": "13_2120827410023411712",
+              "start": 30,
+              "url": "https://t.co/nrhHXLcs9T"
+            },
+            {
+              "display_url": "x.com/MZK_Amia2B/sta…",
+              "end": 77,
+              "expanded_url": "https://twitter.com/MZK_Amia2B/status/2120783393319178472",
+              "start": 54,
+              "url": "https://t.co/rHBOVoA4Oy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120827585521426465",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2120827410023411712"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 556,
+          "like_count": 43,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120783393319178472",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "やってみたよ\n風邪引いてるからか、ちょっと女声の調子が悪い https://t.co/nrhHXLcs9T https://t.co/rHBOVoA4Oy"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-19T07:45:35.000Z",
+        "description": "MTF /HRT since 25.11.16/抑郁(疑似已转双)/ASD/互fo/oder/已经出柜了，家长党",
+        "id": "1560533329912311808",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120849853026889745",
+        "name": "Lily 🏳️‍⚧️",
+        "pinned_tweet_id": "2036571069851771293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560533329912311808/1771295987",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023587572161933312/nuq0npKD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1643,
+          "following_count": 1618,
+          "like_count": 171501,
+          "listed_count": 0,
+          "media_count": 86,
+          "tweet_count": 734
+        },
+        "url": "",
+        "username": "BdZzbw6goo2",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-23T01:49:43.000Z",
+        "description": "MtF(未診断)/高２/可愛いものが大好き\n音ゲーマー / 両声類 / 作曲練習生\n理想に向かって邁進中！\nーーーーーーーーーーーーーーーーーーーーーー\n1000フォロワー到達→2026/11/12",
+        "id": "2047130718447529985",
+        "is_identity_verified": false,
+        "location": "満開の桜の木の下",
+        "most_recent_tweet_id": "2120847381826777492",
+        "name": "香月なのは🌸🏳️‍⚧️",
+        "pinned_tweet_id": "2118533014536003929",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047130718447529985/1791765434",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119441559561338880/5QDcM4Vr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1027,
+          "following_count": 1724,
+          "like_count": 10545,
+          "listed_count": 6,
+          "media_count": 163,
+          "tweet_count": 7331
+        },
+        "url": "",
+        "username": "MZK_Amia2B",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

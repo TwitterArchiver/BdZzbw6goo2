@@ -1,0 +1,159 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118582100949708800"
+      ]
+    },
+    "author_id": "1560533329912311808",
+    "conversation_id": "2118582145891594572",
+    "created_at": "2026-11-06T05:51:59.000Z",
+    "display_text_range": [
+      0,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T06:51:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118582145891594572"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/Zzoxe5X1zH",
+          "end": 38,
+          "expanded_url": "https://x.com/BdZzbw6goo2/status/2118582145891594572/photo/1",
+          "media_key": "3_2118582100949708800",
+          "start": 15,
+          "url": "https://t.co/Zzoxe5X1zH"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118582145891594572",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2118582100949708800"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "😋（全程在医师的指导下服用） https://t.co/Zzoxe5X1zH"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2118582100949708800",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWa3MjKbsAAtNHa.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118582100949708800"
+          ]
+        },
+        "author_id": "1560533329912311808",
+        "conversation_id": "2118582145891594572",
+        "created_at": "2026-11-06T05:51:59.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T06:51:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118582145891594572"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Zzoxe5X1zH",
+              "end": 38,
+              "expanded_url": "https://x.com/BdZzbw6goo2/status/2118582145891594572/photo/1",
+              "media_key": "3_2118582100949708800",
+              "start": 15,
+              "url": "https://t.co/Zzoxe5X1zH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118582145891594572",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118582100949708800"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "😋（全程在医师的指导下服用） https://t.co/Zzoxe5X1zH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-19T07:45:35.000Z",
+        "description": "MTF /HRT since 25.11.16/中重度抑郁(疑似已转双)/ASD/互fo/oder/已经出柜了，家长党",
+        "id": "1560533329912311808",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118582145891594572",
+        "name": "Lily 🏳️‍⚧️",
+        "pinned_tweet_id": "2036571069851771293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560533329912311808/1771295987",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023587572161933312/nuq0npKD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1362,
+          "following_count": 1535,
+          "like_count": 165596,
+          "listed_count": 0,
+          "media_count": 79,
+          "tweet_count": 708
+        },
+        "url": "",
+        "username": "BdZzbw6goo2",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

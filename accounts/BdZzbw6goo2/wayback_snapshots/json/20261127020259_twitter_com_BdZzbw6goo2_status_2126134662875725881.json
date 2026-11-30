@@ -1,0 +1,209 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1560533329912311808",
+    "conversation_id": "2126134662875725881",
+    "created_at": "2026-11-27T02:02:59.000Z",
+    "display_text_range": [
+      0,
+      62
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T03:02:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126134662875725881"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/bdzzbw6goo2/st…",
+          "end": 86,
+          "expanded_url": "https://twitter.com/bdzzbw6goo2/status/2126133646646260006",
+          "start": 63,
+          "url": "https://t.co/pj7zoMKBZP"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126134662875725881",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126133646646260006",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "loperamide的心脏毒性真的不可小视，然后还有它的代谢物可能还有神经毒性（能破坏多巴胺能神经元）。建议就是千万不要尝试 https://t.co/pj7zoMKBZP"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2126133635917197312",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYGLRvHasAAgF4Q.jpg",
+        "width": 943
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1560533329912311808",
+        "conversation_id": "2126134662875725881",
+        "created_at": "2026-11-27T02:02:59.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T03:02:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126134662875725881"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/bdzzbw6goo2/st…",
+              "end": 86,
+              "expanded_url": "https://twitter.com/bdzzbw6goo2/status/2126133646646260006",
+              "start": 63,
+              "url": "https://t.co/pj7zoMKBZP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126134662875725881",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126133646646260006",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "loperamide的心脏毒性真的不可小视，然后还有它的代谢物可能还有神经毒性（能破坏多巴胺能神经元）。建议就是千万不要尝试 https://t.co/pj7zoMKBZP"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126133635917197312"
+          ]
+        },
+        "author_id": "1560533329912311808",
+        "conversation_id": "2126133646646260006",
+        "created_at": "2026-11-27T01:58:57.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T02:58:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126133646646260006"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/dOJmXUz70c",
+              "end": 57,
+              "expanded_url": "https://x.com/BdZzbw6goo2/status/2126133646646260006/photo/1",
+              "media_key": "3_2126133635917197312",
+              "start": 34,
+              "url": "https://t.co/dOJmXUz70c"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126133646646260006",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126133635917197312"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 15,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "无视心脏毒性，继续服用（所有药物均遵医嘱使用，仅供娱乐，请勿模仿） https://t.co/dOJmXUz70c"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-19T07:45:35.000Z",
+        "description": "MTF /HRT since 25.11.16/抑郁(疑似已转双)/ASD/互fo/oder/已经出柜了，家长党",
+        "id": "1560533329912311808",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126134662875725881",
+        "name": "Lily 🏳️‍⚧️",
+        "pinned_tweet_id": "2036571069851771293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560533329912311808/1771295987",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023587572161933312/nuq0npKD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1684,
+          "following_count": 1654,
+          "like_count": 180817,
+          "listed_count": 1,
+          "media_count": 87,
+          "tweet_count": 739
+        },
+        "url": "",
+        "username": "BdZzbw6goo2",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108062043035357184"
+      ]
+    },
+    "author_id": "1560533329912311808",
+    "conversation_id": "2108062862568718564",
+    "created_at": "2026-10-08T05:12:07.000Z",
+    "display_text_range": [
+      0,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T06:12:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108062862568718564"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/wHt5Gibnnp",
+          "end": 82,
+          "expanded_url": "https://x.com/BdZzbw6goo2/status/2108062862568718564/photo/1",
+          "media_key": "3_2108062043035357184",
+          "start": 59,
+          "url": "https://t.co/wHt5Gibnnp"
+        },
+        {
+          "display_url": "x.com/BdZzbw6goo2/st…",
+          "end": 106,
+          "expanded_url": "https://twitter.com/BdZzbw6goo2/status/2101585365169828245",
+          "start": 83,
+          "url": "https://t.co/LikEbdCART"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108062862568718564",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2108062043035357184"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2101585365169828245",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这玩意当抗雄的效果还行（注射后第三周），CPA停药3周后泌乳素的水平也恢复正常了。就是为啥2卡尺的凝胶谷值为啥这么低 https://t.co/wHt5Gibnnp https://t.co/LikEbdCART"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1021,
+        "media_key": "3_2108062043035357184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUFXQlebUAACTkS.jpg",
+        "width": 1179
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2101585355518705664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSpUvwTbAAAMoVp.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108062043035357184"
+          ]
+        },
+        "author_id": "1560533329912311808",
+        "conversation_id": "2108062862568718564",
+        "created_at": "2026-10-08T05:12:07.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T06:12:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108062862568718564"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/wHt5Gibnnp",
+              "end": 82,
+              "expanded_url": "https://x.com/BdZzbw6goo2/status/2108062862568718564/photo/1",
+              "media_key": "3_2108062043035357184",
+              "start": 59,
+              "url": "https://t.co/wHt5Gibnnp"
+            },
+            {
+              "display_url": "x.com/BdZzbw6goo2/st…",
+              "end": 106,
+              "expanded_url": "https://twitter.com/BdZzbw6goo2/status/2101585365169828245",
+              "start": 83,
+              "url": "https://t.co/LikEbdCART"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108062862568718564",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108062043035357184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2101585365169828245",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这玩意当抗雄的效果还行（注射后第三周），CPA停药3周后泌乳素的水平也恢复正常了。就是为啥2卡尺的凝胶谷值为啥这么低 https://t.co/wHt5Gibnnp https://t.co/LikEbdCART"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2101585355518705664"
+          ]
+        },
+        "author_id": "1560533329912311808",
+        "conversation_id": "2101585365169828245",
+        "created_at": "2026-09-20T08:12:51.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-20T09:12:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2101585365169828245"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/alNIkzTaNe",
+              "end": 77,
+              "expanded_url": "https://x.com/BdZzbw6goo2/status/2101585365169828245/photo/1",
+              "media_key": "3_2101585355518705664",
+              "start": 54,
+              "url": "https://t.co/alNIkzTaNe"
+            },
+            {
+              "display_url": "x.com/BdZzbw6goo2/st…",
+              "end": 101,
+              "expanded_url": "https://twitter.com/BdZzbw6goo2/status/2100591326148563357",
+              "start": 78,
+              "url": "https://t.co/AI0vXhz6wq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2101585365169828245",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2101585355518705664"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 3607,
+          "like_count": 52,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2100591326148563357",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "到手用了几天了，除了最开始一两天注射部位有点疼以外没啥其他的不适感。等过个3，4周去查性激素再看看效果咋样 https://t.co/alNIkzTaNe https://t.co/AI0vXhz6wq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-19T07:45:35.000Z",
+        "description": "MTF /HRT since 25.11.16/中重度抑郁/ASD/互fo/oder/已经出柜了，家长党",
+        "id": "1560533329912311808",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108062862568718564",
+        "name": "Lily 🏳️‍⚧️",
+        "pinned_tweet_id": "2036571069851771293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560533329912311808/1771295987",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023587572161933312/nuq0npKD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1232,
+          "following_count": 1433,
+          "like_count": 142433,
+          "listed_count": 0,
+          "media_count": 72,
+          "tweet_count": 689
+        },
+        "url": "",
+        "username": "BdZzbw6goo2",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

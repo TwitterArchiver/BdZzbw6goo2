@@ -1,0 +1,326 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116111621093466112"
+      ]
+    },
+    "author_id": "1560533329912311808",
+    "conversation_id": "2116102433571246207",
+    "created_at": "2026-10-30T10:15:03.000Z",
+    "display_text_range": [
+      14,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T11:15:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116111632116142476"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1999010147713298437",
+          "start": 0,
+          "username": "Qianqian_owo"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/KC0rvn3oRa",
+          "end": 63,
+          "expanded_url": "https://x.com/BdZzbw6goo2/status/2116111632116142476/photo/1",
+          "media_key": "3_2116111621093466112",
+          "start": 40,
+          "url": "https://t.co/KC0rvn3oRa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116111632116142476",
+    "in_reply_to_user_id": "1999010147713298437",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2116111621093466112"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116102433571246207",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Qianqian_owo 这玩意我还真有，刚买的，又是被云烟的包装给吸引到了 https://t.co/KC0rvn3oRa"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2116111621093466112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV3wTshaIAA6T7W.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2116102420275302401",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV3n8IzakAEBJil.jpg",
+        "width": 946
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2116102420229222400",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV3n8IobcAAutl8.jpg",
+        "width": 946
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116111621093466112"
+          ]
+        },
+        "author_id": "1560533329912311808",
+        "conversation_id": "2116102433571246207",
+        "created_at": "2026-10-30T10:15:03.000Z",
+        "display_text_range": [
+          14,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T11:15:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116111632116142476"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1999010147713298437",
+              "start": 0,
+              "username": "Qianqian_owo"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/KC0rvn3oRa",
+              "end": 63,
+              "expanded_url": "https://x.com/BdZzbw6goo2/status/2116111632116142476/photo/1",
+              "media_key": "3_2116111621093466112",
+              "start": 40,
+              "url": "https://t.co/KC0rvn3oRa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116111632116142476",
+        "in_reply_to_user_id": "1999010147713298437",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116111621093466112"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116102433571246207",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Qianqian_owo 这玩意我还真有，刚买的，又是被云烟的包装给吸引到了 https://t.co/KC0rvn3oRa"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116102420275302401",
+            "3_2116102420229222400"
+          ]
+        },
+        "author_id": "1999010147713298437",
+        "conversation_id": "2116102433571246207",
+        "created_at": "2026-10-30T09:38:30.000Z",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T10:38:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116102433571246207"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/NIclgpjcLc",
+              "end": 104,
+              "expanded_url": "https://x.com/Qianqian_owo/status/2116102433571246207/photo/1",
+              "media_key": "3_2116102420275302401",
+              "start": 81,
+              "url": "https://t.co/NIclgpjcLc"
+            },
+            {
+              "display_url": "pic.x.com/NIclgpjcLc",
+              "end": 104,
+              "expanded_url": "https://x.com/Qianqian_owo/status/2116102433571246207/photo/1",
+              "media_key": "3_2116102420229222400",
+              "start": 81,
+              "url": "https://t.co/NIclgpjcLc"
+            },
+            {
+              "display_url": "x.com/bdzzbw6goo2/st…",
+              "end": 128,
+              "expanded_url": "https://twitter.com/bdzzbw6goo2/status/2116038551502819434",
+              "start": 105,
+              "url": "https://t.co/lPWH2LKqxX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116102433571246207",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116102420275302401"
+          },
+          {
+            "media_key": "3_2116102420229222400"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 33,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116038551502819434",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "要我说中国的美育全都花到香烟上了这句话说的是真对\n对了，我前段时间在抖音上看到了另外两款云烟特别好看的香烟。看来云烟为了吸引别人多买他的烟设计烟盒真的别出心裁啊 https://t.co/NIclgpjcLc https://t.co/lPWH2LKqxX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-19T07:45:35.000Z",
+        "description": "MTF /HRT since 25.11.16/中重度抑郁/ASD/互fo/oder/已经出柜了，家长党",
+        "id": "1560533329912311808",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116111632116142476",
+        "name": "Lily 🏳️‍⚧️",
+        "pinned_tweet_id": "2036571069851771293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560533329912311808/1771295987",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023587572161933312/nuq0npKD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1321,
+          "following_count": 1504,
+          "like_count": 159809,
+          "listed_count": 0,
+          "media_count": 75,
+          "tweet_count": 698
+        },
+        "url": "",
+        "username": "BdZzbw6goo2",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-11T06:55:43.000Z",
+        "description": "那就当一辈子的王八蛋吧\n小学博士学历 中国国家主席习近平总书记私生子 一个永远没有开智的嘉豪、蠢人、小丑、野狗、巨婴、懦夫、玻璃心、精神病、乐子人 不喜欢我的都是垃圾\n平时不怎么说话（毕竟说了也没人看，还会得罪人）有时候因为VPN欠费会动不动消失",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "MadoHomu.love",
+                "end": 23,
+                "expanded_url": "http://MadoHomu.love",
+                "start": 0,
+                "url": "https://t.co/I8UQPuPBj5"
+              }
+            ]
+          }
+        },
+        "id": "1999010147713298437",
+        "is_identity_verified": false,
+        "location": "喜剧监狱&工作地址：北京市西城区西长安街174号",
+        "most_recent_tweet_id": "2116110438199144537",
+        "name": "芊姐亡命天涯🇨🇳🇹🇼🇭🇰🇲🇴🇲🇳",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1999010147713298437/1793159616",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114581389400256512/g69lUlU1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 75,
+          "following_count": 564,
+          "like_count": 2860,
+          "listed_count": 0,
+          "media_count": 21,
+          "tweet_count": 135
+        },
+        "url": "https://t.co/I8UQPuPBj5",
+        "username": "Qianqian_owo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

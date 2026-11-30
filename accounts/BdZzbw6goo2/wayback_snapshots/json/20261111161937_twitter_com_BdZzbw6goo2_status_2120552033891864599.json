@@ -1,0 +1,264 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120552020889473024"
+      ]
+    },
+    "author_id": "1560533329912311808",
+    "conversation_id": "2120552033891864599",
+    "created_at": "2026-11-11T16:19:37.000Z",
+    "display_text_range": [
+      0,
+      3
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T17:19:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120552033891864599"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/n1Qsy6rKf6",
+          "end": 27,
+          "expanded_url": "https://x.com/BdZzbw6goo2/status/2120552033891864599/photo/1",
+          "media_key": "3_2120552020889473024",
+          "start": 4,
+          "url": "https://t.co/n1Qsy6rKf6"
+        },
+        {
+          "display_url": "x.com/wenya87232/sta…",
+          "end": 51,
+          "expanded_url": "https://twitter.com/wenya87232/status/2120515388295499817",
+          "start": 28,
+          "url": "https://t.co/hYDUqPx3o3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120552033891864599",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2120552020889473024"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120515388295499817",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "中正？ https://t.co/n1Qsy6rKf6 https://t.co/hYDUqPx3o3"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1568,
+        "media_key": "3_2120552020889473024",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW220-zakAA9FH3.jpg",
+        "width": 1264
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120552020889473024"
+          ]
+        },
+        "author_id": "1560533329912311808",
+        "conversation_id": "2120552033891864599",
+        "created_at": "2026-11-11T16:19:37.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T17:19:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120552033891864599"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/n1Qsy6rKf6",
+              "end": 27,
+              "expanded_url": "https://x.com/BdZzbw6goo2/status/2120552033891864599/photo/1",
+              "media_key": "3_2120552020889473024",
+              "start": 4,
+              "url": "https://t.co/n1Qsy6rKf6"
+            },
+            {
+              "display_url": "x.com/wenya87232/sta…",
+              "end": 51,
+              "expanded_url": "https://twitter.com/wenya87232/status/2120515388295499817",
+              "start": 28,
+              "url": "https://t.co/hYDUqPx3o3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120552033891864599",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2120552020889473024"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120515388295499817",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "中正？ https://t.co/n1Qsy6rKf6 https://t.co/hYDUqPx3o3"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1940803395088273411",
+        "conversation_id": "2120473034704535955",
+        "created_at": "2026-11-11T13:54:00.000Z",
+        "display_text_range": [
+          13,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T14:54:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120515388295499817"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1560533329912311808",
+              "start": 0,
+              "username": "BdZzbw6goo2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120515388295499817",
+        "in_reply_to_user_id": "1560533329912311808",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3558,
+          "like_count": 7,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120473034704535955",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@BdZzbw6goo2 介于小证和大证石之间的中证👍🏻"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-19T07:45:35.000Z",
+        "description": "MTF /HRT since 25.11.16/抑郁(疑似已转双)/ASD/互fo/oder/已经出柜了，家长党",
+        "id": "1560533329912311808",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120552033891864599",
+        "name": "Lily 🏳️‍⚧️",
+        "pinned_tweet_id": "2036571069851771293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560533329912311808/1771295987",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023587572161933312/nuq0npKD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1454,
+          "following_count": 1577,
+          "like_count": 170586,
+          "listed_count": 1,
+          "media_count": 83,
+          "tweet_count": 722
+        },
+        "url": "",
+        "username": "BdZzbw6goo2",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-03T16:02:51.000Z",
+        "description": "cn温雅 常驻重庆\n08/♒/ISFJ/MtF已出柜 家长不管党 含糖中🍥\nlesbian枕头公主妹感p\n反共 厌男 后结构女性主义 LBTwithoutG\n墙内高中文科就读中 低质量低产出coser 天空树棉花糖lo娘\n单亲家庭 双相情感障碍II型 BPD 重度焦虑\n中文/English/日本語 🆗",
+        "id": "1940803395088273411",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA",
+        "most_recent_tweet_id": "2120524979880316967",
+        "name": "Artemis🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1940803395088273411/1776868390",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096175189793083392/1r-2MuPz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 360,
+          "following_count": 340,
+          "like_count": 3844,
+          "listed_count": 1,
+          "media_count": 121,
+          "tweet_count": 2090
+        },
+        "url": "",
+        "username": "wenya87232",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

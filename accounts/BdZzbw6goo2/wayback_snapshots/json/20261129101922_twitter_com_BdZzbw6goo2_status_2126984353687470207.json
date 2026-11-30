@@ -1,0 +1,220 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1560533329912311808",
+    "conversation_id": "2126982953934954699",
+    "created_at": "2026-11-29T10:19:22.000Z",
+    "display_text_range": [
+      8,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T11:19:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126984353687470207"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2106780960251588608",
+          "start": 0,
+          "username": "l3olum"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126984353687470207",
+    "in_reply_to_user_id": "1560533329912311808",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126983973142417443",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@l3olum 理论上来说抗雄能力是比CPA好的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1560533329912311808",
+        "conversation_id": "2126982953934954699",
+        "created_at": "2026-11-29T10:19:22.000Z",
+        "display_text_range": [
+          8,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T11:19:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126984353687470207"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2106780960251588608",
+              "start": 0,
+              "username": "l3olum"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126984353687470207",
+        "in_reply_to_user_id": "1560533329912311808",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126983973142417443",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@l3olum 理论上来说抗雄能力是比CPA好的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1560533329912311808",
+        "conversation_id": "2126982953934954699",
+        "created_at": "2026-11-29T10:17:51.000Z",
+        "display_text_range": [
+          8,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T11:17:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126983973142417443"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2106780960251588608",
+              "start": 0,
+              "username": "l3olum"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126983973142417443",
+        "in_reply_to_user_id": "2106780960251588608",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126982953934954699",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@l3olum 激动剂的话睾酮水平会在2-4天后达到峰值，然后7-14天后回落到去势水平"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-19T07:45:35.000Z",
+        "description": "MTF /HRT since 25.11.16/抑郁(疑似已转双)/ASD/互fo/oder/已经出柜了，家长党",
+        "id": "1560533329912311808",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126984353687470207",
+        "name": "Lily 🏳️‍⚧️",
+        "pinned_tweet_id": "2036571069851771293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560533329912311808/1771295987",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023587572161933312/nuq0npKD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1684,
+          "following_count": 1655,
+          "like_count": 181547,
+          "listed_count": 1,
+          "media_count": 87,
+          "tweet_count": 743
+        },
+        "url": "",
+        "username": "BdZzbw6goo2",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-04T16:20:38.000Z",
+        "description": "INFP｜小证含糖｜已出柜｜家长党？｜重焦重郁｜16岁｜高二｜mtf｜169cm  41.5kg｜同类互fo呀｜hrt2026.10.22🍥",
+        "id": "2106780960251588608",
+        "is_identity_verified": false,
+        "location": "1km",
+        "most_recent_tweet_id": "2126983182356783108",
+        "name": "苏打豆汁🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2106780960251588608/1795414324",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106781859699142656/_sT1XhdQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 302,
+          "following_count": 212,
+          "like_count": 1154,
+          "listed_count": 1,
+          "media_count": 47,
+          "tweet_count": 315
+        },
+        "url": "",
+        "username": "l3olum",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

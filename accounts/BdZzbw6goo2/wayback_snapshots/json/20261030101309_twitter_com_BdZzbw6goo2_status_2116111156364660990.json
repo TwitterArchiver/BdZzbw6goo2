@@ -1,0 +1,159 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116111146688430080"
+      ]
+    },
+    "author_id": "1560533329912311808",
+    "conversation_id": "2116111156364660990",
+    "created_at": "2026-10-30T10:13:09.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T11:13:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116111156364660990"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/LURvINj7OS",
+          "end": 28,
+          "expanded_url": "https://x.com/BdZzbw6goo2/status/2116111156364660990/photo/1",
+          "media_key": "3_2116111146688430080",
+          "start": 5,
+          "url": "https://t.co/LURvINj7OS"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116111156364660990",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2116111146688430080"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "绝版人物 https://t.co/LURvINj7OS"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2116111146688430080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV3v4FObwAAy96E.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116111146688430080"
+          ]
+        },
+        "author_id": "1560533329912311808",
+        "conversation_id": "2116111156364660990",
+        "created_at": "2026-10-30T10:13:09.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T11:13:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116111156364660990"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/LURvINj7OS",
+              "end": 28,
+              "expanded_url": "https://x.com/BdZzbw6goo2/status/2116111156364660990/photo/1",
+              "media_key": "3_2116111146688430080",
+              "start": 5,
+              "url": "https://t.co/LURvINj7OS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116111156364660990",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2116111146688430080"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "绝版人物 https://t.co/LURvINj7OS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-19T07:45:35.000Z",
+        "description": "MTF /HRT since 25.11.16/中重度抑郁/ASD/互fo/oder/已经出柜了，家长党",
+        "id": "1560533329912311808",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116111156364660990",
+        "name": "Lily 🏳️‍⚧️",
+        "pinned_tweet_id": "2036571069851771293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560533329912311808/1771295987",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023587572161933312/nuq0npKD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1321,
+          "following_count": 1504,
+          "like_count": 159808,
+          "listed_count": 0,
+          "media_count": 74,
+          "tweet_count": 697
+        },
+        "url": "",
+        "username": "BdZzbw6goo2",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

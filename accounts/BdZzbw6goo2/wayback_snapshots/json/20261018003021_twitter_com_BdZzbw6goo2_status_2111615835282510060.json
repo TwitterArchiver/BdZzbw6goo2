@@ -1,0 +1,769 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111522834925383680"
+      ],
+      "media_source_tweet_id": [
+        "2111523299184554132"
+      ]
+    },
+    "author_id": "1560533329912311808",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1233113060732092416",
+          "name": "Arknights"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1233113060732092416",
+          "name": "Arknights"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1491897789013393420",
+          "name": "Strategy games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1491900085583577097",
+          "name": "Idol games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1491900373098921986",
+          "name": "Gacha games"
+        }
+      }
+    ],
+    "conversation_id": "2111615835282510060",
+    "created_at": "2026-10-18T00:30:21.000Z",
+    "display_text_range": [
+      0,
+      133
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T01:30:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111615835282510060"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 69,
+          "start": 64,
+          "tag": "明日方舟"
+        },
+        {
+          "end": 74,
+          "start": 70,
+          "tag": "凯尔希"
+        },
+        {
+          "end": 78,
+          "start": 75,
+          "tag": "女仆"
+        },
+        {
+          "end": 82,
+          "start": 79,
+          "tag": "男娘"
+        },
+        {
+          "end": 89,
+          "start": 83,
+          "tag": "可爱男孩子"
+        },
+        {
+          "end": 98,
+          "start": 90,
+          "tag": "cosplay"
+        },
+        {
+          "end": 109,
+          "start": 99,
+          "tag": "cosㅤㅤㅤㅤㅤㅤ"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1248822270513967105",
+          "start": 3,
+          "username": "Yukiorange02"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/y1Hanrc2cl",
+          "end": 133,
+          "expanded_url": "https://x.com/Yukiorange02/status/2111523299184554132/photo/1",
+          "media_key": "3_2111522834925383680",
+          "start": 110,
+          "url": "https://t.co/y1Hanrc2cl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111615835282510060",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2111522834925383680"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111523299184554132",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Yukiorange02: 喜欢的男娘宝子们点点关注捏，随便可以进主页群里聊聊天捏，以后多多更新，7000fo更新涩涩\n#明日方舟 #凯尔希 #女仆 #男娘 #可爱男孩子 #cosplay #cosㅤㅤㅤㅤㅤㅤ https://t.co/y1Hanrc2cl"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1172,
+        "media_key": "3_2111522834925383680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU2i1L7acAAL7ki.jpg",
+        "width": 2558
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111522834925383680"
+          ],
+          "media_source_tweet_id": [
+            "2111523299184554132"
+          ]
+        },
+        "author_id": "1560533329912311808",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1233113060732092416",
+              "name": "Arknights"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1233113060732092416",
+              "name": "Arknights"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491897789013393420",
+              "name": "Strategy games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491900085583577097",
+              "name": "Idol games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491900373098921986",
+              "name": "Gacha games"
+            }
+          }
+        ],
+        "conversation_id": "2111615835282510060",
+        "created_at": "2026-10-18T00:30:21.000Z",
+        "display_text_range": [
+          0,
+          133
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T01:30:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111615835282510060"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 69,
+              "start": 64,
+              "tag": "明日方舟"
+            },
+            {
+              "end": 74,
+              "start": 70,
+              "tag": "凯尔希"
+            },
+            {
+              "end": 78,
+              "start": 75,
+              "tag": "女仆"
+            },
+            {
+              "end": 82,
+              "start": 79,
+              "tag": "男娘"
+            },
+            {
+              "end": 89,
+              "start": 83,
+              "tag": "可爱男孩子"
+            },
+            {
+              "end": 98,
+              "start": 90,
+              "tag": "cosplay"
+            },
+            {
+              "end": 109,
+              "start": 99,
+              "tag": "cosㅤㅤㅤㅤㅤㅤ"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1248822270513967105",
+              "start": 3,
+              "username": "Yukiorange02"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/y1Hanrc2cl",
+              "end": 133,
+              "expanded_url": "https://x.com/Yukiorange02/status/2111523299184554132/photo/1",
+              "media_key": "3_2111522834925383680",
+              "start": 110,
+              "url": "https://t.co/y1Hanrc2cl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111615835282510060",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111522834925383680"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111523299184554132",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Yukiorange02: 喜欢的男娘宝子们点点关注捏，随便可以进主页群里聊聊天捏，以后多多更新，7000fo更新涩涩\n#明日方舟 #凯尔希 #女仆 #男娘 #可爱男孩子 #cosplay #cosㅤㅤㅤㅤㅤㅤ https://t.co/y1Hanrc2cl"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111522834925383680"
+          ]
+        },
+        "author_id": "1248822270513967105",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1233113060732092416",
+              "name": "Arknights"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1233113060732092416",
+              "name": "Arknights"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491897789013393420",
+              "name": "Strategy games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491900085583577097",
+              "name": "Idol games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491900373098921986",
+              "name": "Gacha games"
+            }
+          }
+        ],
+        "conversation_id": "2111523299184554132",
+        "created_at": "2026-10-17T18:22:39.000Z",
+        "display_text_range": [
+          0,
+          91
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T19:22:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111523299184554132"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 51,
+              "start": 46,
+              "tag": "明日方舟"
+            },
+            {
+              "end": 56,
+              "start": 52,
+              "tag": "凯尔希"
+            },
+            {
+              "end": 60,
+              "start": 57,
+              "tag": "女仆"
+            },
+            {
+              "end": 64,
+              "start": 61,
+              "tag": "男娘"
+            },
+            {
+              "end": 71,
+              "start": 65,
+              "tag": "可爱男孩子"
+            },
+            {
+              "end": 80,
+              "start": 72,
+              "tag": "cosplay"
+            },
+            {
+              "end": 91,
+              "start": 81,
+              "tag": "cosㅤㅤㅤㅤㅤㅤ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/y1Hanrc2cl",
+              "end": 115,
+              "expanded_url": "https://x.com/Yukiorange02/status/2111523299184554132/photo/1",
+              "media_key": "3_2111522834925383680",
+              "start": 92,
+              "url": "https://t.co/y1Hanrc2cl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111523299184554132",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111522834925383680"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 413,
+          "like_count": 6,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "喜欢的男娘宝子们点点关注捏，随便可以进主页群里聊聊天捏，以后多多更新，7000fo更新涩涩\n#明日方舟 #凯尔希 #女仆 #男娘 #可爱男孩子 #cosplay #cosㅤㅤㅤㅤㅤㅤ https://t.co/y1Hanrc2cl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-19T07:45:35.000Z",
+        "description": "MTF /HRT since 25.11.16/中重度抑郁/ASD/互fo/oder/已经出柜了，家长党",
+        "id": "1560533329912311808",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111615835282510060",
+        "name": "Lily 🏳️‍⚧️",
+        "pinned_tweet_id": "2036571069851771293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560533329912311808/1771295987",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023587572161933312/nuq0npKD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1279,
+          "following_count": 1475,
+          "like_count": 149736,
+          "listed_count": 0,
+          "media_count": 72,
+          "tweet_count": 692
+        },
+        "url": "",
+        "username": "BdZzbw6goo2",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-04-11T03:56:56.000Z",
+        "description": "03，喜欢cos自己喜欢的角色，目前成都\n爱好看番，明日方舟，赛马娘\n性格内向，精神状态正常，喜欢短发角色\n同好私信qq扩列一起玩，接cos委托\n🚪52加好友一起聊天捏，接广 测评",
+        "id": "1248822270513967105",
+        "is_identity_verified": false,
+        "location": "🇨🇳四川成都",
+        "most_recent_tweet_id": "2111528119010250991",
+        "name": "可爱的雪",
+        "pinned_tweet_id": "2107578440883032355",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1248822270513967105/1782339938",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2069910821392744448/ICxJpMIE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6447,
+          "following_count": 847,
+          "like_count": 3635,
+          "listed_count": 25,
+          "media_count": 56,
+          "tweet_count": 311
+        },
+        "url": "",
+        "username": "Yukiorange02",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1560533329912311808",
+    "conversation_id": "2120473034704535955",
+    "created_at": "2026-11-11T12:50:47.000Z",
+    "display_text_range": [
+      8,
+      142
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T13:50:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120499478008590759"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2103160099821019137",
+          "start": 0,
+          "username": "Xu72sw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120499478008590759",
+    "in_reply_to_user_id": "2103160099821019137",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120494758317740515",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Xu72sw 这个算不上大证，开倒是挺简单的，我当时是把父母带过去了的（他们表示同意），然后他（医师）也就随便问了两句（就大概什么时候出现这种想法，你自己是怎么看待自己的第一/二性特征啊这些），如实回答就好了。（最好不要表现出有任何其他精神疾病，不然很可能就随便给你开点药就打发了）"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1560533329912311808",
+        "conversation_id": "2120473034704535955",
+        "created_at": "2026-11-11T12:50:47.000Z",
+        "display_text_range": [
+          8,
+          142
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T13:50:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120499478008590759"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2103160099821019137",
+              "start": 0,
+              "username": "Xu72sw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120499478008590759",
+        "in_reply_to_user_id": "2103160099821019137",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120494758317740515",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Xu72sw 这个算不上大证，开倒是挺简单的，我当时是把父母带过去了的（他们表示同意），然后他（医师）也就随便问了两句（就大概什么时候出现这种想法，你自己是怎么看待自己的第一/二性特征啊这些），如实回答就好了。（最好不要表现出有任何其他精神疾病，不然很可能就随便给你开点药就打发了）"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2103160099821019137",
+        "conversation_id": "2120473034704535955",
+        "created_at": "2026-11-11T12:32:01.000Z",
+        "display_text_range": [
+          13,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T13:32:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120494758317740515"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1560533329912311808",
+              "start": 0,
+              "username": "BdZzbw6goo2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120494758317740515",
+        "in_reply_to_user_id": "1560533329912311808",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 118,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120473034704535955",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@BdZzbw6goo2 是如何这么快速通大证的呢...求教"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-19T07:45:35.000Z",
+        "description": "MTF /HRT since 25.11.16/抑郁(疑似已转双)/ASD/互fo/oder/已经出柜了，家长党",
+        "id": "1560533329912311808",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120499478008590759",
+        "name": "Lily 🏳️‍⚧️",
+        "pinned_tweet_id": "2036571069851771293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560533329912311808/1771295987",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023587572161933312/nuq0npKD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1383,
+          "following_count": 1554,
+          "like_count": 170424,
+          "listed_count": 0,
+          "media_count": 82,
+          "tweet_count": 718
+        },
+        "url": "",
+        "username": "BdZzbw6goo2",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-24T16:31:24.000Z",
+        "description": "一只Mtf /出厂日期：2010.09.26/INFP-T/DIY HRT：2026.10.03🍥/高敏/已出柜 半反对党/现居福建QZ/小证2026.10.16\n好闺蜜：@niklashausen\n\n在这个烦嚣的世界 请你一定要记得 你 是自由的你.",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 99,
+                "start": 86,
+                "username": "niklashausen"
+              }
+            ]
+          }
+        },
+        "id": "2103160099821019137",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120497469951979741",
+        "name": "🍥晩叙🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2103160099821019137/1793287331",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104761090668425216/Au55Grav_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 120,
+          "following_count": 319,
+          "like_count": 3239,
+          "listed_count": 0,
+          "media_count": 14,
+          "tweet_count": 159
+        },
+        "url": "",
+        "username": "Xu72sw",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

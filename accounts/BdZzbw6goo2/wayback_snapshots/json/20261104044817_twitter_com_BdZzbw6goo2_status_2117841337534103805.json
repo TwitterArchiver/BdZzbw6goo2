@@ -1,0 +1,243 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1560533329912311808",
+    "conversation_id": "2117540454573171169",
+    "created_at": "2026-11-04T04:48:17.000Z",
+    "display_text_range": [
+      12,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T05:48:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117841337534103805"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1949220315336470529",
+          "start": 0,
+          "username": "wimzylens0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117841337534103805",
+    "in_reply_to_user_id": "1949220315336470529",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117839218944991506",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@wimzylens0 买来收藏的啦，我家里面还有不少补呢"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1560533329912311808",
+        "conversation_id": "2117540454573171169",
+        "created_at": "2026-11-04T04:48:17.000Z",
+        "display_text_range": [
+          12,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T05:48:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117841337534103805"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1949220315336470529",
+              "start": 0,
+              "username": "wimzylens0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117841337534103805",
+        "in_reply_to_user_id": "1949220315336470529",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117839218944991506",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wimzylens0 买来收藏的啦，我家里面还有不少补呢"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1949220315336470529",
+        "conversation_id": "2117540454573171169",
+        "created_at": "2026-11-04T04:39:52.000Z",
+        "display_text_range": [
+          13,
+          132
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T05:39:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117839218944991506"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1560533329912311808",
+              "start": 0,
+              "username": "BdZzbw6goo2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117839218944991506",
+        "in_reply_to_user_id": "1560533329912311808",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 9,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117540454573171169",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@BdZzbw6goo2 虾仁 (◎_◎;)兽雌，很不安全的吧……\ndiy 都比兽雌要安全吧……diy 的主要问题是质量不稳定，还容易被污染有点杂质，会有激素波动\n兽用雌激素可能有兽用的复合物，兽用标准是针对动物的，剂量还大，万一过敏了，或者用的量大了就完蛋了……"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-19T07:45:35.000Z",
+        "description": "MTF /HRT since 25.11.16/中重度抑郁(疑似已转双)/ASD/互fo/oder/已经出柜了，家长党",
+        "id": "1560533329912311808",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117841337534103805",
+        "name": "Lily 🏳️‍⚧️",
+        "pinned_tweet_id": "2036571069851771293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560533329912311808/1771295987",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023587572161933312/nuq0npKD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1342,
+          "following_count": 1521,
+          "like_count": 163410,
+          "listed_count": 0,
+          "media_count": 77,
+          "tweet_count": 704
+        },
+        "url": "",
+        "username": "BdZzbw6goo2",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-26T21:28:55.000Z",
+        "description": "loje pakala li kama soweli suwi\nwalo suno ~ suwi suwi\nsoweli lili lon pona\ntenpo ala\n❤️：@allthistime42 (仅限喵使用)",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 102,
+                "start": 88,
+                "username": "allthistime42"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wimzylens.blogspot.com",
+                "end": 23,
+                "expanded_url": "https://wimzylens.blogspot.com",
+                "start": 0,
+                "url": "https://t.co/KTkSJFMGJZ"
+              }
+            ]
+          }
+        },
+        "id": "1949220315336470529",
+        "is_identity_verified": false,
+        "location": "∿",
+        "most_recent_tweet_id": "2117840926945234979",
+        "name": "Lens Zzz",
+        "pinned_tweet_id": "1994583508883575161",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1949220315336470529/1793100213",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115040462633410560/ORBQt9xq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 310,
+          "following_count": 313,
+          "like_count": 15995,
+          "listed_count": 2,
+          "media_count": 387,
+          "tweet_count": 1834
+        },
+        "url": "https://t.co/KTkSJFMGJZ",
+        "username": "wimzylens0",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
